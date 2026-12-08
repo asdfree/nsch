@@ -24,7 +24,6 @@ nsch_stata_import <-
 		
 		this_df
 	}
-
 nsch_screener_url <-
 	"https://www2.census.gov/programs-surveys/nsch/datasets/2022/nsch_2022_screener_Stata.zip"
 
